@@ -1,6 +1,6 @@
 {
   "name": "@markedjs/testutils",
-  "version": "18.4.0-0",
+  "version": "18.4.2-0",
   "description": "Test utilities for marked and marked extensions",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
@@ -37,7 +37,7 @@
     "@markedjs/html-differ": "^5.0.5",
     "front-matter": "^4.0.2",
     "marked": "18.4.2",
-    "marked-repo": "https://github.com/markedjs/marked/tarball/v18.4.0"
+    "marked-repo": "https://github.com/markedjs/marked/tarball/v18.4.2"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
